@@ -1,0 +1,4 @@
+-- ClaimUI - DISABLED
+-- The old dropper claim flow is replaced by the carry->bank system.
+-- This script is kept as a placeholder. Can be deleted safely.
+-- The CarryHUD and BankResult flash in CarryHUD.lua handle the new UI.
